@@ -1,0 +1,12 @@
+pe\edu\galaxytraining\apps\proyectopostulantes\view\DlgRegistroPostulante.class
+pe\edu\galaxytraining\apps\proyectopostulantes\view\FrmPostulantes$1.class
+pe\edu\galaxytraining\apps\proyectopostulantes\dao\UbigeoDAO.class
+pe\edu\galaxytraining\apps\proyectopostulantes\ProyectoPostulantes.class
+pe\edu\galaxytraining\apps\proyectopostulantes\util\BDConexion.class
+pe\edu\galaxytraining\apps\proyectopostulantes\model\Ubigeo.class
+pe\edu\galaxytraining\apps\proyectopostulantes\model\Postulante.class
+pe\edu\galaxytraining\apps\proyectopostulantes\util\Validador.class
+pe\edu\galaxytraining\apps\proyectopostulantes\view\FrmPostulantes.class
+pe\edu\galaxytraining\apps\proyectopostulantes\dao\PostulanteDAO.class
+pe\edu\galaxytraining\apps\proyectopostulantes\view\DlgRegistroPostulante$1.class
+pe\edu\galaxytraining\apps\proyectopostulantes\view\DlgRegistroPostulante$1$1.class
